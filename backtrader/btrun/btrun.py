@@ -21,6 +21,8 @@
 from __future__ import (absolute_import, division, print_function,
                         unicode_literals)
 
+import utils.transport
+import utils.session
 import argparse
 import datetime
 import inspect
